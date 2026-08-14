@@ -1,0 +1,22 @@
+* {
+  background-color: #283437;
+}
+
+#btn-reload {
+  width: 60px;
+  height: 60px;
+  border: white 2px solid;
+  border-radius: 4px;
+  background-color: #9FA4A5;
+  background-image: url("./asset/reload.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transition: 0.5s;
+}
+
+#btn-reload:hover {
+  cursor: pointer;
+  border-radius: 30px;
+  transform: rotate(180deg);
+}
