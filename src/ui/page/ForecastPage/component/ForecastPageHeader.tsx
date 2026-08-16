@@ -6,7 +6,6 @@ interface Props {
   forecastDto: ForecastDto | undefined;
   isLoading: boolean;
   lastUpdateTime: Date | undefined;
-  isError: boolean;
   handleReload: () => void;
 }
 
@@ -14,7 +13,6 @@ export default function ForecastPageHeader({
                                               forecastDto,
                                               isLoading,
                                               lastUpdateTime,
-                                              isError,
                                               handleReload
                                            }: Props) {
   return (
@@ -23,7 +21,6 @@ export default function ForecastPageHeader({
               forecastDto={forecastDto}
               isLoading={isLoading}
               lastUpdateTime={lastUpdateTime}
-              isError={isError}
               handleReload={handleReload}
           />
           <ForecastLocation

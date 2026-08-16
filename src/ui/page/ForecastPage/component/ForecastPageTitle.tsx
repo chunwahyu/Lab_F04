@@ -5,7 +5,6 @@ interface Props {
   forecastDto: ForecastDto | undefined;
   isLoading: boolean;
   lastUpdateTime: Date | undefined;
-  isError: boolean;
   handleReload: () => void;
 }
 
@@ -13,7 +12,6 @@ export default function ForecastPageTitle({
                                             forecastDto,
                                             isLoading,
                                             lastUpdateTime,
-                                            isError,
                                             handleReload
                                           }: Props) {
   return (
@@ -23,7 +21,7 @@ export default function ForecastPageTitle({
           <div className="text-white text-end me-3">
             Last Update Time:<br/>
             {
-              forecastDto && !isLoading && !isError && lastUpdateTime
+              forecastDto && !isLoading && lastUpdateTime
                 ? format(lastUpdateTime, "dd/MM/yyyy HH:mm:ss")
                 : "loading..."
             }
